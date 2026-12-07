@@ -27,6 +27,7 @@ def register_cache_policy(app):
         digest = asset_digest(filename)
         response = send_from_directory(
             app.static_folder, filename, conditional=True, etag=digest, max_age=0,
+            mimetype="font/woff2" if filename.lower().endswith(".woff2") else None,
         )
         if digest and request.args.get("asset_version") == digest:
             response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
