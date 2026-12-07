@@ -3,7 +3,7 @@
       <picture class="block w-full h-full">
         <source media="(max-width: 640px)" srcset="{{ url_for('static', filename='images/m hero uq.webp') }}" type="image/webp">
         <source srcset="{{ url_for('static', filename='images/hero uq.webp') }}" type="image/webp">
-        <img src="{{ url_for('static', filename='images/hero uq.webp') }}" alt="UQ Brisbane hero" class="w-full h-full object-cover"  loading="lazy" decoding="async">
+        <img src="{{ url_for('static', filename='images/hero uq.webp') }}" alt="UQ Brisbane hero" class="w-full h-full object-cover"  loading="lazy" decoding="async" data-hero-image-pending>
       </picture>
     </div>
   <div class="absolute inset-0 bg-slate-950/45 hidden lg:block">

@@ -1,4 +1,5 @@
 ﻿{% extends 'base.html' %}
+{% set hero_image_loading = true %}
 {% block title %}Study at University of Sydney from Pakistan | Visa Culture{% endblock %}
 {% block meta_description %}Compare University of Sydney courses, English requirements, scholarship options and living costs before planning your application from Pakistan.{% endblock %}
 {% block head %}
@@ -11,7 +12,6 @@
 {% include 'partials/schema/sydney_landing-faq.html' %}
 {% endblock %}
 
-<script src="{{ url_for('static', filename='js/premium-animations.js') }}"></script>
 {% endblock %}
 {% block content %}
 <div class="mel-wrap text-[var(--mel-ink)]">

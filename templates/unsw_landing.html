@@ -1,4 +1,5 @@
 ﻿{% extends 'base.html' %}
+{% set hero_image_loading = true %}
 {% block title %}Study at UNSW Sydney from Pakistan | Visa Culture{% endblock %}
 {% block meta_description %}Understand UNSW Sydney admissions, study costs and scholarship options, with English requirements and application guidance for Pakistani students.{% endblock %}
 {% block head %}
@@ -11,7 +12,6 @@
 {% include 'partials/schema/unsw_landing-faq.html' %}
 {% endblock %}
 
-<script src="{{ url_for('static', filename='js/premium-animations.js') }}"></script>
 {% endblock %}
 {% block content %}
 <div class="mel-wrap text-[var(--mel-ink)]">
